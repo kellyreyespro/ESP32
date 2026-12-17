@@ -1,0 +1,40 @@
+
+> wled@16.0.1 test
+> node --test
+
+▶ Function
+  ▶ isFileNewerThan
+    ✔ should return true if the file is newer than the provided time (0.6857ms)
+    ✔ should return false if the file is older than the provided time (0.1809ms)
+    ✔ should throw an exception if the file does not exist (0.2817ms)
+  ✔ isFileNewerThan (1.7096ms)
+  ▶ isAnyFileInFolderNewerThan
+    ✔ should return true if a file in the folder is newer than the given time (0.6457ms)
+    ✔ should return false if no files in the folder are newer than the given time (0.5927ms)
+    ✔ should throw an exception if the folder does not exist (0.4478ms)
+  ✔ isAnyFileInFolderNewerThan (2.2788ms)
+✔ Function (7.9702ms)
+▶ Script
+  ▶ should build if
+    ✔ html_*.h files are missing (2532.8192ms)
+    ✔ only one html_*.h file is missing (2738.9523ms)
+    ✔ script was executed with -f or --force (7807.0122ms)
+    ✔ a file changes (4122.5089ms)
+    ✔ a inlined file changes (4149.5936ms)
+    ✔ a settings file changes (4130.6164ms)
+    ✔ the favicon changes (4158.781ms)
+    ✔ cdata.js changes (4052.904ms)
+    ✔ package.json changes (3979.5302ms)
+  ✔ should build if (37673.934ms)
+  ▶ should not build if
+    ✔ the files are already built (3311.0751ms)
+  ✔ should not build if (3311.3034ms)
+✔ Script (41093.8389ms)
+ℹ tests 16
+ℹ suites 6
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 41652.0495

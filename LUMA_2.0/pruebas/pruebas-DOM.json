@@ -1,0 +1,35 @@
+[
+  {
+    "role": "programador",
+    "domRuntime": "passed",
+    "resourceLoad": true,
+    "conflictMerge": true,
+    "threeD": "not tested: no GPU",
+    "api": "test fixture, not hardware",
+    "calls": [
+      "status",
+      "config",
+      "scenes",
+      "startup",
+      "user-interface",
+      "wled-read",
+      "time"
+    ]
+  },
+  {
+    "role": "usuario",
+    "domRuntime": "passed",
+    "resourceLoad": true,
+    "conflictMerge": true,
+    "threeD": "not tested: no GPU",
+    "api": "test fixture, not hardware",
+    "calls": [
+      "status",
+      "config",
+      "scenes",
+      "startup",
+      "user-interface",
+      "time"
+    ]
+  }
+]

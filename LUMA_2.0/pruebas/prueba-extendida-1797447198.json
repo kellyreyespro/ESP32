@@ -1,0 +1,32 @@
+[
+  {
+    "test": "color_estatico_#ff0000",
+    "passed": true,
+    "details": null
+  },
+  {
+    "test": "color_estatico_#00ff00",
+    "passed": true,
+    "details": null
+  },
+  {
+    "test": "color_estatico_#0000ff",
+    "passed": true,
+    "details": null
+  },
+  {
+    "test": "apagado_API",
+    "passed": true,
+    "details": null
+  },
+  {
+    "test": "reproduccion_API",
+    "passed": true,
+    "details": null
+  },
+  {
+    "test": "excepcion",
+    "passed": false,
+    "details": "('scenes', 403, '{\"error\":\"No puedes modificar escenas de otro autor\"}')"
+  }
+]

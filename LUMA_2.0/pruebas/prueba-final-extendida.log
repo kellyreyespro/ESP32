@@ -1,0 +1,9 @@
+vectores 0
+Traceback (most recent call last):
+  File "C:\Users\Usuario\Documents\Codex\2026-12-15\files-pasted-by-the-user-act\work\luma2\test-extended.py", line 25, in <module>
+    got=call('render-test','POST',{'scene':v['scene'],'time':v['time']})['frame'];delta=max(abs(int(a[j:j+2],16)-int(b[j:j+2],16)) for a,b in zip(got,v['expected']) for j in [1,3,5]);maxdiff=max(maxdiff,delta)
+        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\Documents\Codex\2026-12-15\files-pasted-by-the-user-act\work\luma2\test-extended.py", line 11, in call
+    assert r.status_code==code,(k,r.status_code,r.text[:200]);time.sleep(.05);return r.json() if r.headers.get('Content-Type','').startswith('application/json') else r.text
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: ('render-test', 400, '{"error":"JSON inv�lido o demasiado complejo"}')

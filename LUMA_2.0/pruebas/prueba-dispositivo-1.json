@@ -1,0 +1,7 @@
+[
+  {
+    "test": "excepcion",
+    "passed": false,
+    "detail": "('Connection aborted.', ConnectionResetError(10054, 'Se ha forzado la interrupción de una conexión existente por el host remoto', None, 10054, None))"
+  }
+]

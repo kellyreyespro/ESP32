@@ -1,0 +1,18 @@
+{
+  "port": "COM7",
+  "chip": "ESP32-D0WD-V3 (revision v3.1)",
+  "features": [
+    "Wi-Fi",
+    "BT",
+    "Dual Core + LP Core",
+    "240MHz",
+    "Vref calibration in eFuse",
+    "Coding Scheme None"
+  ],
+  "mac": "48:e7:29:9f:6a:58",
+  "flash_id": "0x164054",
+  "flash_bytes": 4194304,
+  "sha256": "5cec01f6ba1f4cb54159c32e1ca2163f444ddbb723eaed8ec23251ccf89d0646",
+  "md5_flash_verificado": "eccc196a01ef57e9daabd048d622686d",
+  "respaldo_validado": true
+}

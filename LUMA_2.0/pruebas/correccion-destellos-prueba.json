@@ -1,0 +1,99 @@
+[
+  {
+    "change": 1,
+    "color": "#ff0000",
+    "confirmed": true
+  },
+  {
+    "change": 2,
+    "color": "#00ff00",
+    "confirmed": true
+  },
+  {
+    "change": 3,
+    "color": "#0000ff",
+    "confirmed": true
+  },
+  {
+    "change": 4,
+    "color": "#ff0000",
+    "confirmed": true
+  },
+  {
+    "change": 5,
+    "color": "#00ff00",
+    "confirmed": true
+  },
+  {
+    "change": 6,
+    "color": "#0000ff",
+    "confirmed": true
+  },
+  {
+    "change": 7,
+    "color": "#ff0000",
+    "confirmed": true
+  },
+  {
+    "change": 8,
+    "color": "#00ff00",
+    "confirmed": true
+  },
+  {
+    "change": 9,
+    "color": "#0000ff",
+    "confirmed": true
+  },
+  {
+    "change": 10,
+    "color": "#ff0000",
+    "confirmed": true
+  },
+  {
+    "change": 11,
+    "color": "#00ff00",
+    "confirmed": true
+  },
+  {
+    "change": 12,
+    "color": "#0000ff",
+    "confirmed": true
+  },
+  {
+    "change": 13,
+    "color": "#ff0000",
+    "confirmed": true
+  },
+  {
+    "change": 14,
+    "color": "#00ff00",
+    "confirmed": true
+  },
+  {
+    "change": 15,
+    "color": "#0000ff",
+    "confirmed": true
+  },
+  {
+    "change": 16,
+    "color": "#ff0000",
+    "confirmed": true
+  },
+  {
+    "change": 17,
+    "color": "#00ff00",
+    "confirmed": true
+  },
+  {
+    "change": 18,
+    "color": "#0000ff",
+    "confirmed": true
+  },
+  {
+    "test": "configuracion_preservada_sin_reinicio",
+    "passed": true,
+    "bootId": "2fcedb725acabf8d8330568b",
+    "currentLimit": 1000,
+    "freeHeap": 106960
+  }
+]

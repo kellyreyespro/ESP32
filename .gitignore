@@ -1,0 +1,15 @@
+# Secretos de LUMA: no se publican (ver LUMA_2.0/VERSION_PUBLICA.md)
+ACCESO-ADMIN-PRIVADO.txt
+**/littlefs/data/admin.json
+**/littlefs/wsec.json
+**/backup-original/filesystem/wsec.json
+**/compilado/littlefs.bin
+**/flash-original-completa.bin
+*.bin.bak
+
+# Compilación y entornos
+.pio/
+node_modules/
+__pycache__/
+*.pyc
+.vscode/

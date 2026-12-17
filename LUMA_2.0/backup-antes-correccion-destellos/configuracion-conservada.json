@@ -1,0 +1,362 @@
+{
+  "format": "LUMA2",
+  "config": {
+    "revision": 4,
+    "value": {
+      "total": 150,
+      "gpio": 23,
+      "type": "WS281x",
+      "order": "GRB",
+      "maxCurrentMa": 1000,
+      "visible": 150,
+      "first": 1,
+      "placement": "head",
+      "reverse": false,
+      "density": 30,
+      "cm": 500,
+      "cap": 5,
+      "ma": 60,
+      "interval": 150,
+      "overrides": {},
+      "mappingCalibrated": false
+    }
+  },
+  "startup": {
+    "revision": 7,
+    "value": {
+      "sceneId": "mxqin2yx9pjcja8dsb4",
+      "brightness": 5,
+      "color": "#ffffff",
+      "speed": 1,
+      "direction": "forward",
+      "loop": true,
+      "duration": 0,
+      "finish": "keep"
+    }
+  },
+  "user-interface": {
+    "revision": 2,
+    "value": {
+      "theme": "dark",
+      "initialPage": "ambientes",
+      "brightnessLimit": 5,
+      "permissions": {
+        "lighting": true,
+        "colors": true,
+        "customDesigns": true,
+        "startup": true
+      },
+      "buttons": [
+        {
+          "id": "btn-travel",
+          "name": "Luz viajera",
+          "icon": "✦",
+          "color": "#ffffff",
+          "sceneId": "travel",
+          "action": "scene",
+          "visible": true,
+          "favorite": true,
+          "category": "Ambientes"
+        },
+        {
+          "id": "btn-rise",
+          "name": "Ascendente",
+          "icon": "✦",
+          "color": "#ffe1a0",
+          "sceneId": "rise",
+          "action": "scene",
+          "visible": true,
+          "favorite": false,
+          "category": "Ambientes"
+        },
+        {
+          "id": "btn-down",
+          "name": "Descendente",
+          "icon": "✦",
+          "color": "#ffe1a0",
+          "sceneId": "down",
+          "action": "scene",
+          "visible": true,
+          "favorite": false,
+          "category": "Ambientes"
+        },
+        {
+          "id": "btn-solid",
+          "name": "Luz fija",
+          "icon": "✦",
+          "color": "#ffe1a0",
+          "sceneId": "solid",
+          "action": "scene",
+          "visible": true,
+          "favorite": false,
+          "category": "Ambientes"
+        },
+        {
+          "id": "btn-rainbow",
+          "name": "Arcoíris",
+          "icon": "✦",
+          "color": "#ffe1a0",
+          "sceneId": "rainbow",
+          "action": "scene",
+          "visible": true,
+          "favorite": false,
+          "category": "Ambientes"
+        },
+        {
+          "id": "btn-pulse",
+          "name": "Respiración",
+          "icon": "✦",
+          "color": "#ffe1a0",
+          "sceneId": "pulse",
+          "action": "scene",
+          "visible": true,
+          "favorite": false,
+          "category": "Ambientes"
+        },
+        {
+          "id": "btn-blink",
+          "name": "Parpadeo",
+          "icon": "✦",
+          "color": "#ffe1a0",
+          "sceneId": "blink",
+          "action": "scene",
+          "visible": true,
+          "favorite": false,
+          "category": "Ambientes"
+        }
+      ]
+    }
+  },
+  "scenes": {
+    "revision": 5,
+    "value": [
+      {
+        "id": "travel",
+        "name": "Luz viajera",
+        "owner": "system",
+        "own": false,
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "travel",
+            "unit": "layer",
+            "from": 1,
+            "to": 43,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          },
+          {
+            "type": "travel",
+            "unit": "layer",
+            "from": 43,
+            "to": 1,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffe1a0",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep",
+        "parallel": false
+      },
+      {
+        "id": "rise",
+        "name": "Ascendente",
+        "owner": "system",
+        "own": false,
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "rise",
+            "unit": "layer",
+            "from": 1,
+            "to": 43,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffe1a0",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep",
+        "parallel": false
+      },
+      {
+        "id": "down",
+        "name": "Descendente",
+        "owner": "system",
+        "own": false,
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "rise",
+            "unit": "layer",
+            "from": 43,
+            "to": 1,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffe1a0",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep",
+        "parallel": false
+      },
+      {
+        "id": "solid",
+        "name": "Luz fija",
+        "owner": "system",
+        "own": false,
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "zone",
+            "unit": "layer",
+            "from": 1,
+            "to": 43,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffe1a0",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep",
+        "parallel": false
+      },
+      {
+        "id": "rainbow",
+        "name": "Arco\\u00edris",
+        "owner": "system",
+        "own": false,
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "rainbow",
+            "unit": "layer",
+            "from": 1,
+            "to": 43,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffe1a0",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep",
+        "parallel": false
+      },
+      {
+        "id": "pulse",
+        "name": "Respiraci\\u00f3n",
+        "owner": "system",
+        "own": false,
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "pulse",
+            "unit": "layer",
+            "from": 1,
+            "to": 43,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffe1a0",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep",
+        "parallel": false
+      },
+      {
+        "id": "blink",
+        "name": "Parpadeo",
+        "owner": "system",
+        "own": false,
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "blink",
+            "unit": "layer",
+            "from": 1,
+            "to": 43,
+            "time": 5,
+            "color": "#ffe1a0",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffe1a0",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep",
+        "parallel": false
+      },
+      {
+        "id": "mxqin2yx9pjcja8dsb4",
+        "own": false,
+        "parallel": false,
+        "name": "Mi inicio",
+        "mode": "sequence",
+        "steps": [
+          {
+            "type": "rainbow",
+            "unit": "layer",
+            "from": 1,
+            "to": 43,
+            "time": 5,
+            "color": "#000000",
+            "color2": "#75a8ff",
+            "width": 20,
+            "cycles": 1,
+            "level": 100
+          }
+        ],
+        "bri": 5,
+        "color": "#ffffff",
+        "loop": true,
+        "repeat": 0,
+        "finish": "keep"
+      }
+    ]
+  }
+}

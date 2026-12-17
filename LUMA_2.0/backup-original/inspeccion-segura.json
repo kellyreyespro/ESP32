@@ -1,0 +1,161 @@
+{
+  "partitions": [
+    {
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "label": "nvs"
+    },
+    {
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "label": "otadata"
+    },
+    {
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1572864,
+      "label": "app0"
+    },
+    {
+      "type": 0,
+      "subtype": 17,
+      "offset": 1638400,
+      "size": 1572864,
+      "label": "app1"
+    },
+    {
+      "type": 1,
+      "subtype": 130,
+      "offset": 3211264,
+      "size": 983040,
+      "label": "spiffs"
+    }
+  ],
+  "files": [
+    {
+      "name": "/49009.gif",
+      "bytes": 586
+    },
+    {
+      "name": "/bkp.cfg.json",
+      "bytes": 2508
+    },
+    {
+      "name": "/cfg.json",
+      "bytes": 2499
+    },
+    {
+      "name": "/index.htm.gz",
+      "bytes": 4999
+    },
+    {
+      "name": "/luma-core.js.gz",
+      "bytes": 1444
+    },
+    {
+      "name": "/luma-designs.json",
+      "bytes": 1802
+    },
+    {
+      "name": "/luma-icon.svg",
+      "bytes": 284
+    },
+    {
+      "name": "/luma-last.json",
+      "bytes": 1566
+    },
+    {
+      "name": "/luma-wifi.png",
+      "bytes": 882
+    },
+    {
+      "name": "/luma.css.gz",
+      "bytes": 9382
+    },
+    {
+      "name": "/luma.htm.gz",
+      "bytes": 4999
+    },
+    {
+      "name": "/luma.js.gz",
+      "bytes": 10057
+    },
+    {
+      "name": "/presets.json",
+      "bytes": 5814
+    },
+    {
+      "name": "/wled.htm.gz",
+      "bytes": 39573
+    },
+    {
+      "name": "/wsec.json",
+      "bytes": 199
+    }
+  ],
+  "hardware_led": {
+    "total": 150,
+    "maxpwr": 1000,
+    "cct": false,
+    "cr": false,
+    "ic": false,
+    "cb": 0,
+    "fps": 42,
+    "rgbwm": 255,
+    "ins": [
+      {
+        "start": 0,
+        "len": 150,
+        "pin": [
+          23
+        ],
+        "order": 0,
+        "rev": false,
+        "skip": 0,
+        "type": 22,
+        "ref": false,
+        "rgbwm": 0,
+        "freq": 0,
+        "maxpwr": 1000,
+        "ledma": 55,
+        "drv": 0,
+        "text": ""
+      }
+    ]
+  },
+  "light": {
+    "scale-bri": 100,
+    "pal-mode": 0,
+    "aseg": false,
+    "gc": {
+      "bri": 1,
+      "col": 2.2,
+      "val": 2.2
+    },
+    "tr": {
+      "dur": 7,
+      "rpc": 5,
+      "hrp": true
+    },
+    "nl": {
+      "mode": 1,
+      "dur": 60,
+      "tbri": 0,
+      "macro": 0
+    }
+  },
+  "ota_protection": {
+    "lock": false,
+    "lock-wifi": false,
+    "pskl": 7,
+    "aota": false,
+    "same-subnet": true
+  },
+  "fs_allocated_blocks": 31,
+  "filesystem_bytes": 983040
+}

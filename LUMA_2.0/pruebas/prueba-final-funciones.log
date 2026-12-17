@@ -1,0 +1,12 @@
+color_estatico_#ff0000 True
+color_estatico_#00ff00 True
+color_estatico_#0000ff True
+apagado_API True
+reproduccion_API True
+Traceback (most recent call last):
+  File "C:\Users\Usuario\Documents\Codex\2026-12-15\files-pasted-by-the-user-act\work\luma2\test-extended.py", line 35, in <module>
+    new=call('scenes','POST',{'revision':allScenes['revision'],'value':allScenes['value']+[scene]},client=guest);record('escena_usuario_compartida',any(x['id']==scene['id'] for x in call('scenes')['value']))
+  File "C:\Users\Usuario\Documents\Codex\2026-12-15\files-pasted-by-the-user-act\work\luma2\test-extended.py", line 11, in call
+    assert r.status_code==code,(k,r.status_code,r.text[:200]);time.sleep(.05);return r.json() if r.headers.get('Content-Type','').startswith('application/json') else r.text
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: ('scenes', 403, '{"error":"No puedes modificar escenas de otro autor"}')

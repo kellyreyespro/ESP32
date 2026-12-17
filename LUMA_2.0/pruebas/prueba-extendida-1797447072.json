@@ -1,0 +1,7 @@
+[
+  {
+    "test": "excepcion",
+    "passed": false,
+    "details": "('render-test', 400, '{\"error\":\"JSON inválido o demasiado complejo\"}')"
+  }
+]

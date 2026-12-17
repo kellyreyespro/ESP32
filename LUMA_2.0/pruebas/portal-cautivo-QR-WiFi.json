@@ -1,0 +1,22 @@
+{
+  "/generate_204": {
+    "status": 302,
+    "location": "http://4.3.2.1/usuario"
+  },
+  "/hotspot-detect.html": {
+    "status": 302,
+    "location": "http://4.3.2.1/usuario"
+  },
+  "/connecttest.txt": {
+    "status": 302,
+    "location": "http://4.3.2.1/usuario"
+  },
+  "dns": {
+    "answered": true,
+    "ip": "4.3.2.1"
+  },
+  "control": {
+    "status": 200,
+    "luma2": true
+  }
+}

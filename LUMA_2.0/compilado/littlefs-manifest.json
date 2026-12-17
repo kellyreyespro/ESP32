@@ -1,0 +1,99 @@
+{
+  "offset": 2686976,
+  "size": 1441792,
+  "used": 974848,
+  "free": 466944,
+  "sha256": "dc4f10588c6dd571f6352675b15c89b9561b42d111d5025a60b18e23f6479e09",
+  "files": [
+    {
+      "path": "/cfg.json",
+      "bytes": 2436,
+      "sha256": "0b53b7fb76552dc6a7b7c86f2ae30a52ec0fac430230d9a71883ccb54c36e070"
+    },
+    {
+      "path": "/data/admin.json",
+      "bytes": 117,
+      "sha256": "662567e40812fb99f2fc5cfff7443385b6a00c321c3ecb70277ea3bffa8e6f94"
+    },
+    {
+      "path": "/data/config.json",
+      "bytes": 249,
+      "sha256": "61aa85ebad0e20dd9e2ca34bb14cb8bd0b7fec5978785668b351cfae53270b6a"
+    },
+    {
+      "path": "/data/scenes.json",
+      "bytes": 2275,
+      "sha256": "9d01f16e3cd35c8eaf76f1edccedb6c6fc53e6eac389409b8449342461b07ffc"
+    },
+    {
+      "path": "/data/startup.json",
+      "bytes": 149,
+      "sha256": "76b564b5e7321858e35e0aead1e5950a0d940d2fad28ab2455df00130b6e6cbc"
+    },
+    {
+      "path": "/data/user-interface.json",
+      "bytes": 1299,
+      "sha256": "be6154daab9f9d42b8dd0d7f2e8cb35ef47327aa61688cf91174f6259f00fe6b"
+    },
+    {
+      "path": "/presets.json",
+      "bytes": 5814,
+      "sha256": "ea5edf74419066e3342a4f6a5d59b5a9d0d160e07b678aef2e09bcd38023f709"
+    },
+    {
+      "path": "/wsec.json",
+      "bytes": 92,
+      "sha256": "cda6a1a7f6c20c259dfa693fecbb1e97e7630b340d2109717fb448753892e35d"
+    },
+    {
+      "path": "/www/assets/44d152d1163186e8.png",
+      "bytes": 4005,
+      "sha256": "44d152d1163186e80a8ee41a118bb997e5d2636d354ee76cabeaae7a2e2aee86"
+    },
+    {
+      "path": "/www/assets/b0e1a07b7acf0859.png",
+      "bytes": 34162,
+      "sha256": "b0e1a07b7acf085910ed310747bdbd9a1cba9e23caac3a03884924b0981421c4"
+    },
+    {
+      "path": "/www/assets/c5d58fabc94a2169.png",
+      "bytes": 8016,
+      "sha256": "c5d58fabc94a21691f1a49b1b874a7904cce64f04fc38932f924b01c3e6ffa72"
+    },
+    {
+      "path": "/www/assets/luma2.css.gz",
+      "bytes": 884,
+      "sha256": "53dfc3e2cd55d1d43d638bfe055739cda554faff996943064019a296ff6b160a"
+    },
+    {
+      "path": "/www/assets/luma2.js.gz",
+      "bytes": 10077,
+      "sha256": "7fd4d9e1ac2e6ac1eb8c7eeccbaa44f7a9f70bcb100ee31a3d18f5484154bc66"
+    },
+    {
+      "path": "/www/assets/model.bin",
+      "bytes": 702865,
+      "sha256": "779ba6b50c12652b0066f3ea2f70bed42196e223cd660fdf1d42427b54c5b2f4"
+    },
+    {
+      "path": "/www/assets/qr-control.png",
+      "bytes": 37798,
+      "sha256": "9163c4ebdc11352f49cc8ee4400dca01b260662bcc27d5faaf7ec5b37e3f0ac5"
+    },
+    {
+      "path": "/www/assets/qr-studio.png",
+      "bytes": 39525,
+      "sha256": "8154941e8b3bf3d88d98255e5ee7f12da41a67e983eca914e95d6419539a02b8"
+    },
+    {
+      "path": "/www/programador.html.gz",
+      "bytes": 42308,
+      "sha256": "182bdbca65bd6ac3e7bcc56d66dae5de6d65a37c8127a2bc0e29c3d91442caf1"
+    },
+    {
+      "path": "/www/usuario.html.gz",
+      "bytes": 22414,
+      "sha256": "8f7e762d3f121e910ee95a93d42f9b8c9d82cdc58caf38b626faedde42390e2c"
+    }
+  ]
+}

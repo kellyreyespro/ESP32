@@ -1,0 +1,13 @@
+color_estatico_#ff0000 True
+color_estatico_#00ff00 True
+color_estatico_#0000ff True
+apagado_API True
+reproduccion_API True
+escena_usuario_compartida True
+efectos_paralelos_nativos True
+usuario_no_modifica_interfaz_admin True
+usuario_no_modifica_escenas_ajenas True
+dos_clientes_WS_sincronizados True
+persistencia_reinicio_USB True
+motor_continua_sin_solicitudes_navegador True
+salud_final True
