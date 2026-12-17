@@ -29,7 +29,7 @@ Las dos apps vienen dentro de la ESP32: no hay que instalar nada. La luz la ejec
 
 `http://4.3.2.1/usuario` · pensada para el celular.
 
-<img src="capturas/app_usuario_celular.png" width="300" alt="LUMA Control en un celular">
+<img src="capturas/app_usuario_celular.png" width="320" alt="LUMA Control en un celular">
 
 | Parte | Para qué sirve |
 |---|---|
